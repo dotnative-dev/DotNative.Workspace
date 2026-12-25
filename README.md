@@ -27,7 +27,7 @@ cd DotNative.Studio
 dotnet run --project tests/DotNative.Studio.Tests -c Release
 ```
 
-Studio restores the published framework and FilePicker rc.7 packages. Editing sibling sources does not automatically replace those packages. The framework still contains its original Studio sources and native packaging workflow during the transition. The [plugin catalog](DotNative.Plugins/docs/plugins.md) describes package selection and independent builds. The Plugins pin includes the imported plugin histories. These pins establish a reproducible development baseline. Full cross-platform release qualification is pending.
+Studio restores the published framework and FilePicker rc.7 packages. Editing sibling sources does not automatically replace those packages. The framework still contains its original Studio sources and native packaging workflow during the transition. The [plugin catalog](https://github.com/dotnative-dev/DotNative.Plugins/blob/58bfd7e2caa503eda36d501cdbeb799c266073d3/docs/plugins.md) describes package selection and independent builds. The Plugins pin includes the imported plugin histories. These pins establish a reproducible development baseline. Full cross-platform release qualification is pending.
 
 ## Update a component
 

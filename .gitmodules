@@ -1,0 +1,9 @@
+[submodule "DotNative"]
+	path = DotNative
+	url = https://github.com/dotnative-dev/DotNative.git
+[submodule "DotNative.Plugins"]
+	path = DotNative.Plugins
+	url = https://github.com/dotnative-dev/DotNative.Plugins.git
+[submodule "DotNative.Studio"]
+	path = DotNative.Studio
+	url = https://github.com/dotnative-dev/DotNative.Studio.git

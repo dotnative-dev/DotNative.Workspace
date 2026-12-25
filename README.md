@@ -5,7 +5,7 @@ One checkout pins three independent repositories. Each workspace commit records 
 | Submodule | Responsibility |
 | --- | --- |
 | [DotNative](https://github.com/dotnative-dev/DotNative) | C# framework, Rust runtime, platform renderers, CLI and templates |
-| [DotNative.Plugins](https://github.com/dotnative-dev/DotNative.Plugins) | Plugin SDK, adapters, templates and integration examples |
+| [DotNative.Plugins](https://github.com/dotnative-dev/DotNative.Plugins) | Plugin SDK, adapters, templates and independently versioned plugins |
 | [DotNative.Studio](https://github.com/dotnative-dev/DotNative.Studio) | Desktop editor, inspector and editor tests |
 
 ## Get started
@@ -27,7 +27,7 @@ cd DotNative.Studio
 dotnet run --project tests/DotNative.Studio.Tests -c Release
 ```
 
-Studio restores the published framework and FilePicker rc.7 packages. Editing sibling sources does not automatically replace those packages. The framework still contains its original Studio sources and native packaging workflow during the transition. Standalone plugin repositories remain separate. These pins establish a reproducible development baseline. Full cross-platform release qualification is pending.
+Studio restores the published framework and FilePicker rc.7 packages. Editing sibling sources does not automatically replace those packages. The framework still contains its original Studio sources and native packaging workflow during the transition. The [plugin catalog](DotNative.Plugins/docs/plugins.md) describes package selection and independent builds. The Plugins pin includes the imported plugin histories. These pins establish a reproducible development baseline. Full cross-platform release qualification is pending.
 
 ## Update a component
 
